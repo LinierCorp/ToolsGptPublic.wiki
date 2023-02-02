@@ -16,7 +16,7 @@ Comme l'application ne collecte aucune donnée utilisateur, aucune information n
 Nous nous réservons le droit de modifier cette politique de confidentialité de temps à autre. Toutes les modifications seront publiées sur cette page.
 
 ## Contactez-nous
-Si vous avez des questions sur cette politique de confidentialité, veuillez nous contacter à l'adresse suivante : _liniercorp@gmail.com_
+Si vous avez des questions sur cette politique de confidentialité, veuillez nous contacter à l'adresse suivante : _liniercorp@gmail.com_.
 
 ## Date d'effet
 Cette politique de confidentialité est entrée en vigueur le 02/02/2023.
