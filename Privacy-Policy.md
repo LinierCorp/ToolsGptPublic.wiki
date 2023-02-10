@@ -1,4 +1,4 @@
-#Privacy Policy
+# Privacy Policy
 
 ## Introduction
 This privacy policy describes the information gathering, use, and disclosure practices of the **ToolsGPT** application.
