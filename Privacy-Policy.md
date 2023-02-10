@@ -1,22 +1,26 @@
-# Privacy Policy
+#Privacy Policy
 
 ## Introduction
-This Privacy Policy describes the practices regarding the collection, use, and disclosure of information by the ToolsGPT app.
+This privacy policy describes the information gathering, use, and disclosure practices of the **ToolsGPT** application.
 
 ## Information Collected
-The ToolsGPT app does not collect any user data.
+The ToolsGPT application does not collect any data when you use the Anonymous mode.
+When you identify yourself using one of the methods provided, we store your identifier in a database.
 
-## Use of Information
-As the app does not collect any user data, no information will be used.
+## Use of collected information
+The ID we collect is necessary for the proper functioning of the service provided by ToolsGPT.
 
 ## Disclosure of Information
-As the app does not collect any user data, no information will be disclosed to third parties.
+No information we collect is disclosed to third parties.
+
+## Right of deletion
+You have the ability to request that we delete all of your data by contacting us at _liniercorp@gmail.com_
 
 ## Changes to this Privacy Policy
-We reserve the right to modify this Privacy Policy from time to time. All changes will be posted on this page.
+We reserve the right to change this privacy policy from time to time. All changes will be posted on this page.
 
 ## Contact Us
-If you have any questions about this Privacy Policy, please contact us at _liniercorp@gmail.com_.
+If you have any questions about this privacy policy, please contact us at _liniercorp@gmail.com_.
 
 ## Effective Date
-This Privacy Policy is effective as of 02-02-2023.
+This privacy policy is effective 02/02/2023, last modified 10/02/2023
