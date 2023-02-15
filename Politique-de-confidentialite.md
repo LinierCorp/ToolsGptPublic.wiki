@@ -14,7 +14,7 @@ L’identifiant que nous collectons est nécessaire au bon fonctionnement du ser
 Aucune information que nous collectons n'est divulguée à des tiers.
 
 ## Droit de suppression
-Vous avez la possibilité de demander à ce que nous supprimions toutes vos données en nous contactant à l'adresse suivante _liniercorp@gmail.com_
+Vous avez la possibilité de supprimer votre compte utilisateur directement dans l'application. Vos données seront alors supprimées de notre base de données.
 
 ## Modifications apportées à cette politique de confidentialité
 Nous nous réservons le droit de modifier cette politique de confidentialité de temps à autre. Toutes les modifications seront publiées sur cette page.
