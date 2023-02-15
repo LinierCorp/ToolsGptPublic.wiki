@@ -15,7 +15,7 @@ No information we collect is disclosed to third parties.
 You have the ability to request that we delete all of your data by contacting us at _liniercorp@gmail.com_
 
 ## Changes to this Privacy Policy
-We reserve the right to change this privacy policy from time to time. All changes will be posted on this page.
+You have the possibility to delete your user account directly in the application. Your data will then be deleted from our database.
 
 ## Contact Us
 If you have any questions about this privacy policy, please contact us at _liniercorp@gmail.com_.
